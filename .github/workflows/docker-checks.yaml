@@ -38,7 +38,7 @@ jobs:
           outputs: type=docker,dest=image.tar
       -
         name: Scan image with Grype
-        uses: docker://cgr.dev/chainguard/grype:latest@sha256:cc994ae911df354748af9c63778f838d5d5c831412194f17e9b7f1ce40ea9e26
+        uses: docker://cgr.dev/chainguard/grype:latest@sha256:6db3cf53204460bd367e91990eadf48971ea3fcdfe8f8554589176c2b6ff1a92
         env:
           GRYPE_DB_CACHE_DIR: /tmp/grype-db
         with:
