@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM cgr.dev/chainguard/go:latest-dev@sha256:d22e6f8bbef409464e7330c0058ba63fae61fd89c741182af997c9ba967b3ec0 AS builder
+FROM cgr.dev/chainguard/go:latest-dev@sha256:c7139c28eaa31c9234d5b99901d2ad2f625d02a977b40e1035963bbf46004d09 AS builder
 
 WORKDIR /work
 
